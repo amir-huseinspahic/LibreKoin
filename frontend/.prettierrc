@@ -1,0 +1,25 @@
+{
+    "plugins": ["@trivago/prettier-plugin-sort-imports"],
+    "semi": true,
+    "singleQuote": true,
+    "tabWidth": 4,
+    "trailingComma": "all",
+    "bracketSpacing": true,
+    "printWidth": 120,
+    "importOrder": [
+        "^(vue/(.*)$)|^(vue$)",
+        "<THIRD_PARTY_MODULES>",
+        "^types$",
+        "^@/stores/(.*)$",
+        "^@/types/(.*)$",
+        "^@/contants/(.*)$",
+        "^@/config/(.*)$",
+        "^@/lib/(.*)$",
+        "^@/components/ui/(.*)$",
+        "^@/components/(.*)$",
+        "^@/styles/(.*)$",
+        "^@/app/(.*)$",
+        "^[./]"
+    ],
+    "importOrderSeparation": true
+}

@@ -1,0 +1,110 @@
+{
+    "locales": {
+        "bs": "Bosanski",
+        "en": "Engleski"
+    },
+
+    "currencies": {
+        "bam": "Bosna i Hercegovina",
+        "rsd": "Srbija",
+        "eur": "Evropska unija",
+        "gbp": "Ujedinjeno Kraljevstvo",
+        "chf": "Švicarska",
+        "usd": "Sjedinjene Američke Države",
+        "cad": "Kanada",
+        "aud": "Australija",
+        "sar": "Saudijska Arabija"
+    },
+
+    "expense": {
+        "name": "Naziv troška",
+        "name_placeholder": "npr. Namirnice, Kafa, Stanarina",
+        "desc": "Opis (Opcionalno)",
+        "desc_placeholder": "Dodaj dodatne detalje...",
+        "amount": "Iznos",
+        "currency": "Valuta",
+        "created_at": "Kreirano",
+        "updated_at": "Izmijenjeno"
+    },
+
+    "theme_select": {
+        "light": "Svijetla",
+        "dark": "Tamna",
+        "auto": "Sistemska"
+    },
+
+    "toast": {
+        "expense_added": " trošak dodan",
+        "expense_updated": "Trošak izmijenjen",
+        "expense_deleted": "Trošak obrisan",
+        "saved_settings": "Postavke spašene"
+    },
+
+    "financial_card": {
+        "title": "Finansijska statistika",
+        "budget_left": "preostalo od",
+        "month_total": "Mjesečni iznos"
+    },
+
+    "day_expenses_card": {
+        "total": "Dnevni ukupni iznos:",
+        "archived_lock": "Ovaj mjesec je samo za čitanje. Omogućite retroaktivno uređivanje u postavkama kako biste izvršili izmjene.",
+        "no_expenses": "Nema troškova za ovaj dan."
+    },
+
+    "create_expense_modal": {
+        "title": "Dodaj novi trošak",
+        "submit_button": "Dodaj trošak"
+    },
+
+    "details_expense_modal": {
+        "titles": {
+            "details": "Detalji troška",
+            "edit": "Uredi trošak",
+            "delete": "Trajno obriši"
+        },
+        "amount": "Iznos troška",
+        "delete_confirm": "Jeste li sigurni da želite obrisati {expense}?",
+        "delete_confirm_flavor": "Ova akcija se ne može poništiti.",
+        "delete_confirm_button": "Potvrdi brisanje"
+    },
+
+    "settings_modal": {
+        "app_settings": "Postavke aplikacije",
+        "language": "Jezik",
+        "theme": "Režim teme",
+        "retro_edit_title": "Dozvoli uređivanje u prošlim mjesecima",
+        "retro_edit_desc": "Onemogućavanje ovoga zaključava arhivirane mjesece samo za čitanje.",
+        "financial_settings": "Finansijske postavke",
+        "currency": "Primarna valuta",
+        "budget": "Mjesečni budžet (Opcionalno)",
+        "budget_desc": "Omogućava automatsku analitiku suficita i deficita na vašoj stranici.",
+        "regional_format": "Regionalni formati",
+        "time": "Prikaz vremena",
+        "date": "Prikaz datuma"
+    },
+
+    "welcome": {
+        "title": "Dobrodošli u LibreKoin 👋",
+        "desc": "Odvojite trenutak da podesite svoje željene postavke.",
+        "button": "Započni"
+    },
+
+    "add": "Dodaj",
+    "create": "Kreiraj",
+    "delete": "Obriši",
+    "edit": "Uredi",
+    "cancel": "Otkaži",
+    "details": "Detalji",
+    "archived": "Arhivirano",
+    "settings": "Opcije",
+    "save": "Spasi",
+    "save_changes": "Spasi izmjene",
+
+    "sr": {
+        "create_expense": "Kreiraj trošak",
+        "details_expense": "Otvori detalje",
+        "settings_modal": "Otvori postavke",
+        "theme_toggle": "Promijeni temu"
+    }
+}

@@ -1,0 +1,110 @@
+{
+    "locales": {
+        "bs": "Bosnian",
+        "en": "English"
+    },
+
+    "currencies": {
+        "bam": "Bosnia & Herzegovina",
+        "rsd": "Serbia",
+        "eur": "European Union",
+        "gbp": "United Kingdom",
+        "chf": "Switzerland",
+        "usd": "United States of America",
+        "cad": "Canada",
+        "aud": "Australia",
+        "sar": "Saudi Arabia"
+    },
+
+    "expense": {
+        "name": "Expense Name",
+        "name_placeholder": "e.g. Groceries, Coffee, Rent",
+        "desc": "Description (Optional)",
+        "desc_placeholder": "Add extra details...",
+        "amount": "Amount",
+        "currency": "Currency",
+        "created_at": "Created",
+        "updated_at": "Modified"
+    },
+
+    "theme_select": {
+        "light": "Light",
+        "dark": "Dark",
+        "auto": "System"
+    },
+
+    "toast": {
+        "expense_added": " expense added",
+        "expense_updated": "Expense updated",
+        "expense_deleted": "Expense deleted",
+        "saved_settings": "Settings Saved"
+    },
+
+    "financial_card": {
+        "title": "Financial Stats",
+        "budget_left": "left out of",
+        "month_total": "Monthly Total"
+    },
+
+    "day_expenses_card": {
+        "total": "Day Total:",
+        "archived_lock": "This month is read-only. Enable retroactive editing in settings to make changes.",
+        "no_expenses": "No expenses on this day."
+    },
+
+    "create_expense_modal": {
+        "title": "Add a new expense",
+        "submit_button": "Add Expense"
+    },
+
+    "details_expense_modal": {
+        "titles": {
+            "details": "Expense Details",
+            "edit": "Edit Expense",
+            "delete": "Permanently Delete"
+        },
+        "amount": "Expense Amount",
+        "delete_confirm": "Are you sure you want to delete {expense}?",
+        "delete_confirm_flavor": "This action cannot be undone.",
+        "delete_confirm_button": "Confirm Delete"
+    },
+
+    "settings_modal": {
+        "app_settings": "Application Settings",
+        "language": "Language",
+        "theme": "Theme Mode",
+        "retro_edit_title": "Allow edits in past months",
+        "retro_edit_desc": "Disabling this enforces a read-only lock on archived months.",
+        "financial_settings": "Financial Settings",
+        "currency": "Primary Currency",
+        "budget": "Monthly Budget (Optional)",
+        "budget_desc": "Enables automatic surplus and deficit analytics on your page.",
+        "regional_format": "Regional Formats",
+        "time": "Time Display",
+        "date": "Date Display"
+    },
+
+    "welcome": {
+        "title": "Welcome to LibreKoin 👋",
+        "desc": "Please take a moment to set up your preferred settings.",
+        "button": "Get Started"
+    },
+
+    "add": "Add",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "cancel": "Cancel",
+    "details": "Details",
+    "archived": "Archived",
+    "settings": "Settings",
+    "save": "Save",
+    "save_changes": "Save Changes",
+
+    "sr": {
+        "create_expense": "Create expense",
+        "details_expense": "Open details",
+        "settings_modal": "Open settings",
+        "theme_toggle": "Toggle theme"
+    }
+}
